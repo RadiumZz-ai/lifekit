@@ -1,147 +1,26 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
-  <title>LifeKit | Decide</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: #101114;
-      color: #f5f5f5;
-      font-family: Arial, sans-serif;
-    }
-
-    .container {
-      max-width: 800px;
-      margin: auto;
-      padding: 24px;
-    }
-
-    header {
-      padding: 24px 0;
-      font-weight: bold;
-      font-size: 22px;
-    }
-
-    .hero {
-      padding: 70px 0 40px;
-    }
-
-    h1 {
-      font-size: clamp(36px, 7vw, 64px);
-      letter-spacing: -2px;
-      line-height: 1.1;
-    }
-
-    p {
-      color: #a1a1aa;
-      line-height: 1.7;
-    }
-
-    textarea {
-      width: 100%;
-      min-height: 130px;
-      padding: 20px;
-      border-radius: 16px;
-      border: 1px solid #333;
-      background: #1b1c20;
-      color: white;
-      font-size: 16px;
-      resize: vertical;
-    }
-
-    button {
-      margin-top: 16px;
-      padding: 15px 25px;
-      border: none;
-      border-radius: 12px;
-      background: #d4ff70;
-      color: #111;
-      font-weight: bold;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background: #b9e65a;
-    }
-
-    .card {
-      margin-top: 30px;
-      padding: 24px;
-      border: 1px solid #333;
-      border-radius: 18px;
-      background: #191a1e;
-    }
-  </style>
-</head>
-
-<body>
-
-  <div class="container">
-
-    <header>LifeKit.</header>
-
-    <section class="hero">
-      <p>INTRODUCING DECIDE</p>
-
-      <h1>Make better<br>decisions.</h1>
-
-      <p>
-        Stop overthinking your next purchase.
-        Tell us what you need.
-      </p>
-    </section>
-
-    <section>
-
-      <textarea
-        id="question"
-        placeholder="Contoh: Aku cari laptop 15 jutaan untuk kerja, coding, dan gaming ringan..."
-      ></textarea>
-
-      <button id="decideBtn" type="button">
-        Help me decide →
-      </button>
-
-      <div class="card" id="result">
-        Your decision starts here.
-      </div>
-
-    </section>
-
-  </div>
-
-  <script>
-    document
-      .getElementById("decideBtn")
-      .addEventListener("click", function () {
-
-        const question =
-          document.getElementById("question").value.trim();
-
-        const result =
-          document.getElementById("result");
-
-        if (!question) {
-          result.textContent =
-            "Ceritakan dulu barang yang ingin kamu beli.";
-          return;
-        }
-
-        result.textContent =
-          "Kebutuhan tersimpan di halaman ini: " +
-          question +
-          ". Fitur rekomendasi akan diaktifkan pada tahap berikutnya.";
-      });
-  </script>
-
-</body>
-</html>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111315"><title>LifeKit | Decide</title><style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color-scheme:dark;--bg:#111315;--panel:#1a1d20;--line:#32383b;--muted:#a2aaac;--text:#f2f5f2;--accent:#d6fa88}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.wrap{max-width:1120px;margin:auto;padding:24px 22px 80px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:22px}.brand{font-size:23px;font-weight:800;letter-spacing:-1px}.brand span{color:var(--accent)}.eyebrow{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:2px;text-transform:uppercase}.topright{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.muted{color:var(--muted)}h1{font-size:clamp(40px,6vw,70px);line-height:1.03;letter-spacing:-2.8px;margin:14px 0}h2{letter-spacing:-.8px;margin:0 0 16px}p{line-height:1.65}.hero{padding:52px 0 30px;max-width:850px}.hero p{max-width:610px}.grid{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px}.stack{display:grid;gap:13px}.field{display:grid;gap:7px;font-size:13px;color:#c4cbca;font-weight:650}.field input,.field textarea,.field select{width:100%;border:1px solid #40484b;border-radius:12px;background:#111416;color:var(--text);padding:13px 14px;outline:none}.field textarea{min-height:112px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--accent);box-shadow:0 0 0 2px #d6fa8820}.btn{border:1px solid #4b5251;background:#282e30;color:var(--text);padding:11px 16px;border-radius:12px;font-weight:750}.btn.primary{background:var(--accent);border-color:var(--accent);color:#182012}.btn:hover:not(:disabled){filter:brightness(1.09)}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.hidden{display:none!important}.note{font-size:13px;color:var(--muted)}.status{min-height:24px;font-size:14px;margin:12px 0}.status.error{color:#ffaaaa}.status.ok{color:var(--accent)}.list{display:grid;gap:10px}.item{padding:15px;border:1px solid var(--line);border-radius:14px;background:#15181a;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.item strong{display:block;margin-bottom:5px}.item small{color:var(--muted)}.pill{font-size:11px;border:1px solid #59634c;color:var(--accent);border-radius:99px;padding:5px 9px}.subhead{margin:0 0 14px}.candidate{border:1px solid var(--line);border-radius:14px;padding:14px;background:#15181a}.candidate .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.candidate .fields .wide{grid-column:1/-1}.score{font-size:30px;font-weight:850;color:var(--accent)}.result{margin-top:14px;border:1px solid #566d3e;background:#222b20;border-radius:14px;padding:17px}.split{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tag{font-size:12px;color:#d1d8d4;background:#282e30;padding:6px 10px;border-radius:8px}.foot{margin-top:34px;border-top:1px solid var(--line);padding-top:18px;font-size:12px;color:var(--muted)}@media(max-width:780px){.grid{grid-template-columns:1fr}.hero{padding:38px 0 24px}.wrap{padding:18px 15px 70px}.panel{padding:19px}.top{padding-bottom:15px}.candidate .fields{grid-template-columns:1fr 1fr}h1{letter-spacing:-1.7px}}@media(max-width:380px){.candidate .fields{grid-template-columns:1fr}.candidate .fields .wide{grid-column:auto}.btn{padding:10px 12px}.topright{justify-content:flex-end}}
+</style></head><body><div class="wrap"><header class="top"><div class="brand">LifeKit<span>.</span></div><div class="topright"><span class="pill">DECIDE / BETA</span><span id="userLabel" class="note"></span><button id="logoutBtn" class="btn hidden" type="button">Keluar</button></div></header>
+<section class="hero"><div class="eyebrow">Your purchase, thoughtfully decided</div><h1>Buy with clarity.<br>Not confusion.</h1><p class="muted">Susun kebutuhan, simpan keputusan, lalu bandingkan kandidat berdasarkan prioritasmu. Tanpa rekomendasi palsu atau harga yang ditebak.</p></section>
+<div id="configWarning" class="panel hidden"><h2>Konfigurasi belum diisi</h2><p>Isi <b>config.js</b> dengan Project URL dan <b>publishable key</b> Supabase kamu, lalu unggah ulang. Jangan masukkan secret key.</p></div>
+<section id="authPanel" class="panel" style="max-width:530px"><h2>Masuk ke LifeKit</h2><p class="note">Daftar atau login untuk menyinkronkan keputusan di HP dan laptop.</p><form id="authForm" class="stack"><label class="field">Email<input id="email" type="email" autocomplete="email" required></label><label class="field">Password (minimal 6 karakter)<input id="password" type="password" minlength="6" autocomplete="current-password" required></label><div class="row"><button class="btn primary" type="submit" id="loginBtn">Masuk</button><button class="btn" type="button" id="signupBtn">Buat akun</button></div></form><p class="note">Pendaftaran baru mungkin membutuhkan konfirmasi melalui email.</p></section>
+<main id="appPanel" class="hidden"><div class="grid"><section class="panel"><div class="row between"><h2>New decision</h2><span class="tag">01 / Define</span></div><form id="decisionForm" class="stack"><label class="field">Apa yang ingin kamu beli?<input id="title" maxlength="120" placeholder="Contoh: Laptop kerja 15 jutaan" required></label><label class="field">Ceritakan kebutuhanmu<textarea id="description" maxlength="3000" placeholder="Untuk Excel berat, coding, ringan dibawa, tahan lama..."></textarea></label><div class="split"><label class="field">Kategori<select id="category"><option>Laptop</option><option>Smartphone</option><option>Tablet</option><option>Headphone</option><option>Smartwatch</option><option>Lainnya</option></select></label><label class="field">Budget maksimum (Rp)<input id="budget" type="number" min="0" max="100000000000" step="1000" placeholder="15000000"></label></div><button type="submit" class="btn primary" id="saveBtn">Simpan keputusan →</button></form><p class="note">Semua keputusan tersimpan privat di akunmu melalui Supabase.</p></section>
+<section class="panel"><div class="row between"><h2>My decisions</h2><span class="tag" id="count">0 tersimpan</span></div><div id="decisionList" class="list"><p class="note">Belum ada keputusan.</p></div></section></div>
+<section class="panel" style="margin-top:18px"><div class="row between"><h2>Compare candidates</h2><span class="tag">02 / Compare</span></div><p class="note">Masukkan sendiri kandidat dan penilaian 1–10 berdasarkan risetmu. Ini kalkulator keputusan, bukan katalog produk atau harga real-time.</p><div class="split"><label class="field">Bobot harga (%)<input id="weightPrice" type="number" min="0" max="100" value="35"></label><label class="field">Bobot kualitas (%)<input id="weightQuality" type="number" min="0" max="100" value="40"></label><label class="field">Bobot kecocokan (%)<input id="weightFit" type="number" min="0" max="100" value="25"></label><label class="field">Budget pembanding (Rp)<input id="compareBudget" type="number" min="0" max="100000000000" value="15000000"></label></div><p class="note">Bobot dinormalisasi otomatis. Skor harga dihitung dari harga relatif terhadap budget, dengan nilai 10 jika harga ≤ 50% budget dan 0 jika ≥ budget. Produk di atas budget diberi tanda.</p><div id="candidates" class="stack" style="margin-top:15px"></div><div class="row" style="margin-top:14px"><button type="button" class="btn" id="addCandidate">+ Tambah kandidat</button><button type="button" class="btn primary" id="compareBtn">Hitung perbandingan</button></div><div id="compareResult" aria-live="polite"></div></section>
+</main><p id="status" class="status" role="status" aria-live="polite"></p><footer class="foot">LifeKit Decide Beta · Tidak ada AI, live price, atau pembayaran pada versi ini. Hasil perbandingan bergantung pada data dan rating yang kamu masukkan.</footer></div>
+<script src="config.js"></script><script type="module">
+import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+const $=id=>document.getElementById(id);const cfg=window.LIFEKIT_CONFIG||{};const configured=/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/i.test(cfg.url||'')&&/^sb_publishable_/.test(cfg.publishableKey||'');let db=null,user=null,decisions=[];
+function message(text,type=''){const el=$('status');el.textContent=text;el.className='status '+type}
+function toggleAuth(){const signed=!!user;$('authPanel').classList.toggle('hidden',signed);$('appPanel').classList.toggle('hidden',!signed);$('logoutBtn').classList.toggle('hidden',!signed);$('userLabel').textContent=user?.email||''}
+if(!configured){$('configWarning').classList.remove('hidden');$('authPanel').classList.add('hidden');message('Lengkapi config.js terlebih dahulu.','error')}else{db=createClient(cfg.url,cfg.publishableKey);const {data:{session},error}=await db.auth.getSession();if(error)message(error.message,'error');user=session?.user||null;toggleAuth();if(user)await loadDecisions();db.auth.onAuthStateChange((_event,session)=>{const next=session?.user||null;const changed=next?.id!==user?.id;user=next;toggleAuth();if(changed){decisions=[];renderDecisions();if(user)setTimeout(loadDecisions,0)}})}
+$('authForm').addEventListener('submit',async e=>{e.preventDefault();if(!db)return;const email=$('email').value.trim(),password=$('password').value;$('loginBtn').disabled=true;const {error}=await db.auth.signInWithPassword({email,password});$('loginBtn').disabled=false;message(error?error.message:'Berhasil masuk.',error?'error':'ok')});
+$('signupBtn').addEventListener('click',async()=>{if(!db)return;const email=$('email').value.trim(),password=$('password').value;if(!email||password.length<6){message('Isi email valid dan password minimal 6 karakter.','error');return}$('signupBtn').disabled=true;const {error}=await db.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}});$('signupBtn').disabled=false;message(error?error.message:'Pendaftaran diproses. Periksa email untuk konfirmasi jika diminta.',error?'error':'ok')});
+$('logoutBtn').addEventListener('click',async()=>{if(db){const {error}=await db.auth.signOut();message(error?error.message:'Berhasil keluar.',error?'error':'ok')}});
+async function loadDecisions(){if(!db||!user)return;const {data,error}=await db.from('decisions').select('id,title,description,category,budget,status,created_at').eq('user_id',user.id).order('created_at',{ascending:false}).limit(100);if(error){message('Gagal memuat: '+error.message,'error');return}decisions=data||[];renderDecisions()}
+function renderDecisions(){const list=$('decisionList');list.replaceChildren();$('count').textContent=decisions.length+' tersimpan';if(!decisions.length){const p=document.createElement('p');p.className='note';p.textContent='Belum ada keputusan.';list.append(p);return}for(const d of decisions){const box=document.createElement('div');box.className='item';const left=document.createElement('div');const title=document.createElement('strong');title.textContent=d.title;const detail=document.createElement('small');detail.textContent=[d.category,d.budget!=null?'Rp'+Number(d.budget).toLocaleString('id-ID'):'Budget belum diisi'].join(' · ');const desc=document.createElement('p');desc.className='note';desc.style.margin='7px 0 0';desc.textContent=(d.description||'').slice(0,150);left.append(title,detail,desc);const del=document.createElement('button');del.type='button';del.className='btn';del.textContent='Hapus';del.setAttribute('aria-label','Hapus '+d.title);del.addEventListener('click',()=>deleteDecision(d.id,d.title));box.append(left,del);list.append(box)}}
+$('decisionForm').addEventListener('submit',async e=>{e.preventDefault();if(!db||!user)return;const title=$('title').value.trim(),description=$('description').value.trim(),budgetText=$('budget').value;const budget=budgetText===''?null:Number(budgetText);if(!title||budget!==null&&(!Number.isFinite(budget)||budget<0||budget>100000000000)){message('Judul atau budget tidak valid.','error');return}$('saveBtn').disabled=true;const {error}=await db.from('decisions').insert({user_id:user.id,title,description,category:$('category').value,budget});$('saveBtn').disabled=false;if(error){message('Gagal menyimpan: '+error.message,'error');return}message('Keputusan berhasil disimpan.','ok');$('decisionForm').reset();await loadDecisions()});
+async function deleteDecision(id,title){if(!confirm('Hapus keputusan "'+title+'"?'))return;const {error}=await db.from('decisions').delete().eq('id',id).eq('user_id',user.id);if(error){message('Gagal menghapus: '+error.message,'error');return}message('Keputusan dihapus.','ok');await loadDecisions()}
+let nextId=0;function addCandidate(){if($('candidates').children.length>=5){message('Maksimal 5 kandidat.','error');return}const id=++nextId;const card=document.createElement('div');card.className='candidate';card.dataset.id=id;card.innerHTML='<div class="row between"><strong>Kandidat '+id+'</strong><button type="button" class="btn remove">Hapus</button></div><div class="fields" style="margin-top:10px"><label class="field wide">Nama produk<input class="name" maxlength="100" placeholder="Contoh: Laptop A"></label><label class="field">Harga (Rp)<input class="price" type="number" min="0" max="100000000000" placeholder="12000000"></label><label class="field">Kualitas (1–10)<input class="quality" type="number" min="1" max="10" step="0.5" value="7"></label><label class="field">Kecocokan (1–10)<input class="fit" type="number" min="1" max="10" step="0.5" value="7"></label></div>';card.querySelector('.remove').addEventListener('click',()=>card.remove());$('candidates').append(card)}$('addCandidate').addEventListener('click',addCandidate);addCandidate();addCandidate();
+$('compareBtn').addEventListener('click',()=>{const weights=['weightPrice','weightQuality','weightFit'].map(id=>Number($(id).value)),budget=Number($('compareBudget').value),cards=[...$('candidates').children];if(weights.some(x=>!Number.isFinite(x)||x<0||x>100)||weights.reduce((a,b)=>a+b,0)<=0||!Number.isFinite(budget)||budget<=0||budget>100000000000){message('Bobot harus 0–100 dengan total > 0, dan budget harus lebih dari nol.','error');return}if(cards.length<2){message('Tambahkan minimal dua kandidat.','error');return}const candidates=[];for(const c of cards){const name=c.querySelector('.name').value.trim(),price=Number(c.querySelector('.price').value),quality=Number(c.querySelector('.quality').value),fit=Number(c.querySelector('.fit').value);if(!name||c.querySelector('.price').value===''||!Number.isFinite(price)||price<0||price>100000000000||[quality,fit].some(x=>!Number.isFinite(x)||x<1||x>10)){message('Lengkapi semua kandidat dengan harga valid dan rating 1–10.','error');return}const priceScore=Math.max(0,Math.min(10,20*(1-price/budget)));const score=(priceScore*weights[0]+quality*weights[1]+fit*weights[2])/weights.reduce((a,b)=>a+b,0);candidates.push({name,price,score,over:price>budget})}candidates.sort((a,b)=>b.score-a.score);const result=$('compareResult');result.replaceChildren();const head=document.createElement('h3');head.textContent='Hasil perbandingan';result.append(head);for(const c of candidates){const row=document.createElement('div');row.className='item';const left=document.createElement('div');const title=document.createElement('strong');title.textContent=c.name;const sub=document.createElement('small');sub.textContent='Rp'+c.price.toLocaleString('id-ID')+(c.over?' · Melebihi budget':'');left.append(title,sub);const score=document.createElement('div');score.className='score';score.textContent=c.score.toFixed(1);row.append(left,score);result.append(row)}const note=document.createElement('p');note.className='note';note.textContent='Skor merupakan kalkulasi dari inputmu, bukan penilaian objektif atau rekomendasi AI. Verifikasi spesifikasi dan harga sebelum membeli.';result.append(note);message('Perbandingan selesai.','ok')});
+</script></body></html>
